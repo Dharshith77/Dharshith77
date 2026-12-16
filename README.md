@@ -8,7 +8,7 @@
 
 - 📫 Reach me **dharshitherra@gmail.com**
 
-- 📄 Know about me [https://drive.google.com/file/d/1A1oz9vK1vVTS1qfPox4p7RuqIps2UzhA/view?usp=sharing](https://drive.google.com/file/d/1A1oz9vK1vVTS1qfPox4p7RuqIps2UzhA/view?usp=sharing)
+- 📄 Know about me [https://drive.google.com/file/d/1ZJHHFDfrdOJj-3Ie-bSlCObIO5t6CwI1/view?usp=sharing](https://drive.google.com/file/d/1ZJHHFDfrdOJj-3Ie-bSlCObIO5t6CwI1/view?usp=sharing)
 
 - 🤖 Check my [Portfolio Website](https://dharshith--portfolio.vercel.app)
 <h3 align="left">Connect with me:</h3>
